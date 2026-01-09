@@ -1,0 +1,21 @@
+{
+  "projectName": "8760",
+  "mode": "file-router",
+  "typescript": true,
+  "tailwind": true,
+  "packageManager": "pnpm",
+  "addOnOptions": {},
+  "git": true,
+  "version": 1,
+  "framework": "react-cra",
+  "chosenAddOns": [
+    "eslint",
+    "cloudflare",
+    "start",
+    "compiler",
+    "shadcn",
+    "table",
+    "tanstack-query",
+    "t3env"
+  ]
+}
